@@ -2,7 +2,8 @@
 ## Sockets
 * [5mm](5mm)
 * [3.5mm](3.5mm)
-## Layouts
+## Keymaps
+* [Keymapdb](https://keymapdb.com/)
 * [Guia de home row mod](https://precondition.github.io/home-row-mods)
 * [miryoku](https://github.com/manna-harbour/miryoku)
 ## Switches
@@ -10,3 +11,5 @@
 ## PCB
 * [Recomendaciones para diseño de PCB](recomendaciones_pcb)
 * [Diseño de pcb](https://wiki.ai03.com/books/pcb-design)
+## Procesadores
+* [pinout RP2040](https://github.com/teclados-mecanicos/documentacion/blob/main/photos/micro/pinout_rp2040_zero.jpg)
