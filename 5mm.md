@@ -1,0 +1,6 @@
+![](https://github.com/teclados-mecanicos/documentacion/blob/main/photos/sockets/5mm/frontal.jpg)
+![](https://github.com/teclados-mecanicos/documentacion/blob/main/photos/sockets/5mm/lateral.jpg)
+![](https://github.com/teclados-mecanicos/documentacion/blob/main/photos/sockets/5mm/trasera.jpg)
+![](https://github.com/teclados-mecanicos/documentacion/blob/main/photos/sockets/5mm/bateria1.jpg)
+![](https://github.com/teclados-mecanicos/documentacion/blob/main/photos/sockets/5mm/bateria2.jpg)
+![](https://github.com/teclados-mecanicos/documentacion/blob/main/photos/sockets/5mm/bateria3.jpg)
