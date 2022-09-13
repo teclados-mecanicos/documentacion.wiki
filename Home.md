@@ -6,6 +6,7 @@
 * [Keymapdb](https://keymapdb.com/)
 * [Guia de home row mod](https://precondition.github.io/home-row-mods)
 * [miryoku](https://github.com/manna-harbour/miryoku)
+* [ Corne de Alvaro ](https://github.com/alvaro-prieto/corne)
 ## Switches
 * [Puntuación de switches](https://github.com/ThereminGoat/switch-scores/blob/master/1-Composite%20Overall%20Total%20Score%20Sheet.csv)
 ## PCB
