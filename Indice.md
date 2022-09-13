@@ -1,20 +1,19 @@
-# Indice
-## Teclados
+# Teclados
 * [Comparativa de slipts](https://jhelvy.shinyapps.io/splitkbcompare/)
 * [awesome mechanical keyboards](https://github.com/BenRoe/awesome-mechanical-keyboard/blob/master/docs/README.md)
 * [awesome split keyboards](https://github.com/diimdeep/awesome-split-keyboards)
-## Sockets
+# Sockets
 * [5mm](5mm)
 * [3.5mm](3.5mm)
-## Keymaps
+# Keymaps
 * [Keymapdb](https://keymapdb.com/)
 * [Guia de home row mod](https://precondition.github.io/home-row-mods)
 * [miryoku](https://github.com/manna-harbour/miryoku)
 * [ Corne de Alvaro ](https://github.com/alvaro-prieto/corne)
-## Switches
+# Switches
 * [Puntuación de switches](https://github.com/ThereminGoat/switch-scores/blob/master/1-Composite%20Overall%20Total%20Score%20Sheet.csv)
-## PCB
+# PCB
 * [Recomendaciones para diseño de PCB](recomendaciones_pcb)
 * [Diseño de pcb](https://wiki.ai03.com/books/pcb-design)
-## Procesadores
+# Procesadores
 * [pinout RP2040](https://github.com/teclados-mecanicos/documentacion/blob/main/photos/micro/pinout_rp2040_zero.jpg)
