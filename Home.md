@@ -1,4 +1,8 @@
 # Indice
+## Teclados
+* [Comparativa de slipts](https://jhelvy.shinyapps.io/splitkbcompare/)
+* [awesome mechanical keyboards](https://github.com/BenRoe/awesome-mechanical-keyboard/blob/master/docs/README.md)
+* [awesome split keyboards](https://github.com/diimdeep/awesome-split-keyboards)
 ## Sockets
 * [5mm](5mm)
 * [3.5mm](3.5mm)
