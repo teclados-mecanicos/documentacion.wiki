@@ -11,7 +11,7 @@
 * [miryoku](https://github.com/manna-harbour/miryoku)
 * [ Corne de Alvaro ](https://github.com/alvaro-prieto/corne)
 * [Diseño de la capa de simbolos](https://getreuer.info/posts/keyboards/symbol-layer/index.html)
-* [Analizador de keymap mediante texto](https://patorjk.com/keyboard-layout-analyzer/v2/)
+* [Analizador de keymap mediante texto (introduces un texto y te permite comparar al mismo tiempo distintos layouts que tu le indicas para ver cual es mas eficiente)](https://patorjk.com/keyboard-layout-analyzer/v2/)
 # Switches
 * [Puntuación de switches](https://github.com/ThereminGoat/switch-scores/blob/master/1-Composite%20Overall%20Total%20Score%20Sheet.csv)
 # PCB
