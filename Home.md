@@ -1,3 +1,5 @@
+# Guias generales
+* [Guia completa para generacion de plate, pcb y firmware](https://zenn.dev/salicylic_acid3/books/gl516_design_guide)
 # Teclados
 * [Comparativa de slipts](https://jhelvy.shinyapps.io/splitkbcompare/)
 * [awesome mechanical keyboards](https://github.com/BenRoe/awesome-mechanical-keyboard/blob/master/docs/README.md)
