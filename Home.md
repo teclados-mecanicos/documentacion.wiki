@@ -21,5 +21,8 @@
 * [Recomendaciones para diseño de PCB](recomendaciones_pcb)
 * [Diseño de pcb](https://wiki.ai03.com/books/pcb-design)
 * [Diseño de teclados desde 0]https://github.com/ruiqimao/keyboard-pcb-guide)
+# Kicad
+[Huellas de switches](https://github.com/daprice/keyswitches.pretty)
+[Coleccion de todo tipo de huellas: switches, oleds, micros...](https://github.com/crides/kleeb)
 # Procesadores
 * [pinout RP2040](https://github.com/teclados-mecanicos/documentacion/blob/main/photos/micro/pinout_rp2040_zero.jpg)
